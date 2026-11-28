@@ -6,6 +6,8 @@ It is used by store owners and marketing teams who want to publish promotions, s
 
 Product page: [kishansavaliya.com/magento-2-notification-bar.html](https://kishansavaliya.com/magento-2-notification-bar.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Any number of bars managed in an admin grid with an add/edit form, inline edit, and mass Enable, Disable and Delete actions.
