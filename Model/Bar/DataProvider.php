@@ -46,7 +46,7 @@ class DataProvider extends AbstractDataProvider
         foreach ($items as $bar) {
             $barData = $bar->getData();
             $barData = $this->convertMultiValueFields($barData);
-            $this->loadedData[$bar->getId()] = $barData;
+            $this->loadedData[$bar->getId() ?? ''] = $barData;
         }
 
         $persistedData = $this->dataPersistor->get('panth_notification_bar');
@@ -55,7 +55,7 @@ class DataProvider extends AbstractDataProvider
             $bar->setData($persistedData);
             $barData = $bar->getData();
             $barData = $this->convertMultiValueFields($barData);
-            $this->loadedData[$bar->getId()] = $barData;
+            $this->loadedData[$bar->getId() ?? ''] = $barData;
             $this->dataPersistor->clear('panth_notification_bar');
         }
 
