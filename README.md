@@ -188,7 +188,7 @@ The table `panth_notification_bar` and the `panth_notification_bar/*` rows in `c
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-notification-bar.html](https://kishansavaliya.com/magento-2-notification-bar.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-notification-bar/issues](https://github.com/mage2sk/module-notification-bar/issues)
 
