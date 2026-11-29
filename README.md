@@ -192,6 +192,10 @@ The table `panth_notification_bar` and the `panth_notification_bar/*` rows in `c
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-notification-bar/issues](https://github.com/mage2sk/module-notification-bar/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers the global settings, creating and editing bars, positions, stacking, countdown timers, targeting recipes, a per-bar option cheat sheet, CSS customisation and troubleshooting.
