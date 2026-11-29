@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-notification-bar",
     "description": "Panth Notification Bar \u2014 display customizable notification bars, promo banners, countdown timers, and announcement strips on your Magento 2 storefront. Multiple bars with scheduling, page targeting, customer group targeting, geo-targeting, CTA buttons, and dismissible with cookie memory. Hyva + Luma compatible.",
     "type": "magento2-module",
-    "version": "1.0.22",
+    "version": "1.0.23",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -28,7 +28,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/framework": "^103.0",
         "magento/module-store": "^101.1",
         "magento/module-cms": "^104.0",
